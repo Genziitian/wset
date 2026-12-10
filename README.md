@@ -13,6 +13,10 @@ WSET Spirits landing page for **Sonal Holland Academy**: mobile-first, animated,
 | `lighthouse-reports/` | Lighthouse HTML reports (production-like server and plain local server). |
 | `start-local-server.command` | macOS double-click launcher that serves `site/` at http://localhost:5500. |
 
+## Live site (Vercel)
+
+Deployed on Vercel. `vercel.json` sets `outputDirectory` to `site/`, so no build step is needed, plus long-cache headers for `img/`, `fonts/` and `video/`. Every push to `main` redeploys automatically.
+
 ## Live site (GitHub Pages)
 
 `site/` deploys automatically to **https://genziitian.github.io/wset/** on every push to `main`, through `.github/workflows/pages.yml`.
